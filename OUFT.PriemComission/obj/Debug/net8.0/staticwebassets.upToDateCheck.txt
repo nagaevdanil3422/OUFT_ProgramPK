@@ -1,0 +1,13 @@
+wwwroot\accounting_icon_179008.ico
+wwwroot\css\style.css
+wwwroot\documents\orders\Приказ_о_зачислении_01.01.01_20260624_222006.docx
+wwwroot\documents\orders\Приказ_о_зачислении_01.01.01_20260624_222850.docx
+wwwroot\documents\orders\Приказ_о_зачислении_02.02.02_20260624_221156.docx
+wwwroot\documents\orders\Приказ_о_зачислении_38.02.06-К_20260624_224914.docx
+wwwroot\documents\orders\Приказ_о_зачислении_38.02.06_20260623.docx
+wwwroot\documents\orders\Приказ_о_зачислении_38.02.06_20260623_163159.docx
+wwwroot\documents\orders\Приказ_о_зачислении_38.02.06_20260625_221100.docx
+wwwroot\documents\orders\Приказ_о_зачислении_40.02.01-К_20260625_235453.docx
+wwwroot\index.html
+wwwroot\js\app.js
+wwwroot\documents\orders\Приказ_о_зачислении_38.02.06_20260630_191100.docx

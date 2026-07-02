@@ -1,0 +1,715 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приемная комиссия ОУФТ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/png" href="/accounting_icon_179008.png">
+</head>
+<body>
+    <!-- Шапка -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-mortarboard fs-3 me-2"></i>
+                Приемная комиссия
+                <span style="color: #f5c842;">ОУФТ</span>
+            </a>
+            <div class="navbar-nav ms-auto align-items-center">
+                <span class="navbar-text text-white-50 me-3" id="userDisplay">
+                    <i class="bi bi-person-circle me-1"></i>
+                </span>
+                <button class="btn btn-outline-light btn-sm" id="logoutBtn">
+                    <i class="bi bi-box-arrow-right"></i> Выйти
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <!-- Вкладки -->
+        <ul class="nav nav-tabs border-0" id="mainTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="abiturients-tab" data-bs-toggle="tab" data-bs-target="#abiturients" type="button" role="tab">
+                    <i class="bi bi-people me-1"></i> Абитуриенты
+                    <span class="badge bg-secondary ms-1" id="statAbiturientsBadge">0</span>
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="applications-tab" data-bs-toggle="tab" data-bs-target="#applications" type="button" role="tab">
+                    <i class="bi bi-file-earmark-text me-1"></i> Заявления
+                    <span class="badge bg-secondary ms-1" id="statApplicationsBadge">0</span>
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="rating-tab" data-bs-toggle="tab" data-bs-target="#rating" type="button" role="tab">
+                    <i class="bi bi-trophy me-1"></i> Рейтинг
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="specialties-tab" data-bs-toggle="tab" data-bs-target="#specialties" type="button" role="tab">
+                    <i class="bi bi-list-ul me-1"></i> Специальности
+                    <span class="badge bg-secondary ms-1" id="statSpecialtiesBadge">0</span>
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="reports-tab" data-bs-toggle="tab" data-bs-target="#reports" type="button" role="tab">
+                    <i class="bi bi-graph-up me-1"></i> Отчеты
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="audit-tab" data-bs-toggle="tab" data-bs-target="#audit" type="button" role="tab">
+                    <i class="bi bi-clock-history me-1"></i> Журнал
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content mt-3">
+            <!-- Вкладка: Абитуриенты -->
+            <div class="tab-pane fade show active" id="abiturients" role="tabpanel">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white d-flex justify-content-between align-items-center border-0 py-3">
+                        <h5 class="mb-0 fw-semibold">
+                            <i class="bi bi-people-fill text-primary me-2"></i>
+                            Список абитуриентов
+                        </h5>
+                        <div>
+                            <button class="btn btn-success btn-sm me-1" onclick="exportToExcel()" title="Экспорт в Excel">
+                                <i class="bi bi-file-earmark-excel"></i> Excel
+                            </button>
+                            <button class="btn btn-outline-secondary btn-sm me-1" onclick="refreshData()" title="Обновить">
+                                <i class="bi bi-arrow-repeat"></i>
+                            </button>
+                            <button class="btn btn-outline-danger btn-sm me-1" onclick="clearAllData()" title="Очистить все">
+                                <i class="bi bi-trash3"></i>
+                            </button>
+                            <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#abiturientModal">
+                                <i class="bi bi-plus-circle"></i> Добавить
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body pt-0">
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <span class="input-group-text bg-white border-end-0">
+                                    <i class="bi bi-search text-muted"></i>
+                                </span>
+                                <input type="text" class="form-control border-start-0" id="searchInput" placeholder="Поиск по фамилии, имени, телефону...">
+                            </div>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle" id="abiturientsTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th style="width: 50px;">#</th>
+                                        <th>ФИО</th>
+                                        <th>Телефон</th>
+                                        <th style="width: 100px;">Заявлений</th>
+                                        <th style="width: 120px;">Действия</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="abiturientsBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           <!-- Вкладка: Заявления -->
+<div class="tab-pane fade" id="applications" role="tabpanel">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-white d-flex justify-content-between align-items-center border-0 py-3">
+            <h5 class="mb-0 fw-semibold">
+                <i class="bi bi-file-earmark-text-fill text-success me-2"></i>
+                Заявления
+            </h5>
+            <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#applicationModal">
+                <i class="bi bi-plus-circle"></i> Добавить заявление
+            </button>
+        </div>
+        <div class="card-body pt-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle" id="applicationsTable">
+                    <thead class="table-light">
+                        <tr>
+                            <th style="width: 50px;">#</th>
+                            <th>Абитуриент</th>
+                            <th>Специальность</th>
+                            <th>Форма</th>
+                            <th>Дата</th>
+                            <th style="width: 90px;">Оригинал</th>
+                            <th style="width: 100px;">Льготы</th>
+                            <th style="width: 140px;">Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody id="applicationsBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+            <!-- Вкладка: Рейтинг -->
+            <div class="tab-pane fade" id="rating" role="tabpanel">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-0 py-3">
+                        <h5 class="mb-0 fw-semibold">
+                            <i class="bi bi-trophy-fill text-warning me-2"></i>
+                            Рейтинговые списки
+                        </h5>
+                    </div>
+                    <div class="card-body pt-0">
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-5">
+                                <select class="form-select" id="ratingSpecialtySelect">
+                                    <option value="">Выберите специальность</option>
+                                </select>
+                            </div>
+                            <div class="col-md-auto">
+                                <button class="btn btn-primary" id="calculateRatingBtn">
+                                    <i class="bi bi-calculator"></i> Рассчитать
+                                </button>
+                            </div>
+                            <div class="col-md-auto">
+                                <button class="btn btn-success" id="generateOrderBtn">
+                                    <i class="bi bi-file-earmark-word"></i> Создать приказ
+                                </button>
+                            </div>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle" id="ratingTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th style="width: 70px;">Место</th>
+                                        <th>ФИО</th>
+                                        <th style="width: 140px;">Рейтинговый балл</th>
+                                        <th style="width: 120px;">Оригинал</th>
+                                        <th style="width: 150px;">Рекомендован</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="ratingBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладка: Специальности -->
+            <div class="tab-pane fade" id="specialties" role="tabpanel">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-0 py-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <h5 class="mb-0 fw-semibold">
+                            <i class="bi bi-list-ul me-2"></i>
+                            Специальности
+                        </h5>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <button class="btn btn-outline-secondary btn-sm" onclick="refreshSpecialties()">
+                                <i class="bi bi-arrow-repeat"></i> Обновить
+                            </button>
+                            <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#specialtyModal" id="addSpecialtyBtn">
+                                <i class="bi bi-plus-circle"></i> Добавить
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body pt-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle" id="specialtiesTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th style="width: 120px;">Код</th>
+                                        <th>Название специальности</th>
+                                        <th style="width: 160px;">Отделение</th>
+                                        <th style="width: 100px;">Форма</th>
+                                        <th style="width: 90px;" class="text-center">Бюджет</th>
+                                        <th style="width: 90px;" class="text-center">Платно</th>
+                                        <th style="width: 120px;" class="text-center">Действия</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="specialtiesBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладка: Отчеты -->
+            <div class="tab-pane fade" id="reports" role="tabpanel">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-0 py-3">
+                        <h5 class="mb-0 fw-semibold">
+                            <i class="bi bi-graph-up-fill text-info me-2"></i>
+                            Статистика по специальностям
+                        </h5>
+                    </div>
+                    <div class="card-body pt-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle" id="reportSpecialtyTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Код</th>
+                                        <th>Специальность</th>
+                                        <th class="text-center">Заявлений</th>
+                                        <th class="text-center">Рекомендовано</th>
+                                        <th class="text-center">Зачислено</th>
+                                        <th class="text-center">Отказ</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="reportSpecialtyBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладка: Журнал действий -->
+            <div class="tab-pane fade" id="audit" role="tabpanel">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-0 py-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <h5 class="mb-0 fw-semibold">
+                            <i class="bi bi-clock-history text-warning me-2"></i>
+                            Журнал действий
+                            <span class="badge bg-secondary ms-2" id="auditCount">0</span>
+                        </h5>
+                        <div>
+                            <button class="btn btn-outline-secondary btn-sm" onclick="loadAuditLogs()">
+                                <i class="bi bi-arrow-repeat"></i> Обновить
+                            </button>
+                            <button class="btn btn-outline-danger btn-sm" id="clearAuditBtn" onclick="clearAuditLogs()" style="display: none;">
+                                <i class="bi bi-trash3"></i> Очистить
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body pt-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle" id="auditTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th style="width: 160px;">Дата/время</th>
+                                        <th style="width: 150px;">Пользователь</th>
+                                        <th style="width: 130px;">Действие</th>
+                                        <th>Сущность</th>
+                                        <th style="width: 60px;">ID</th>
+                                        <th>Подробности</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="auditBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно: Абитуриент -->
+    <div class="modal fade" id="abiturientModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">
+                        <i class="bi bi-person-plus me-2"></i>
+                        Добавление абитуриента
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="abiturientForm">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Фамилия *</label>
+                                <input type="text" class="form-control" id="lastName" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Имя *</label>
+                                <input type="text" class="form-control" id="firstName" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Отчество</label>
+                                <input type="text" class="form-control" id="patronymic">
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Дата рождения</label>
+                                <input type="date" class="form-control" id="birthDate">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Телефон</label>
+                                <input type="text" class="form-control" id="phone">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Email</label>
+                                <input type="email" class="form-control" id="email">
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold">Серия паспорта</label>
+                                <input type="text" class="form-control" id="passportSeries">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold">Номер паспорта</label>
+                                <input type="text" class="form-control" id="passportNumber">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Кем выдан</label>
+                                <input type="text" class="form-control" id="passportIssuedBy">
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold">Дата выдачи</label>
+                                <input type="date" class="form-control" id="passportIssueDate">
+                            </div>
+                            <div class="col-md-8">
+                                <label class="form-label fw-semibold">Адрес регистрации</label>
+                                <input type="text" class="form-control" id="registrationAddress">
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">СНИЛС</label>
+                                <input type="text" class="form-control" id="snils">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Примечание</label>
+                                <input type="text" class="form-control" id="note">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                    <button type="button" class="btn btn-primary" id="saveAbiturientBtn">Сохранить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <!-- Модальное окно: Заявление -->
+<div class="modal fade" data-bs-backdrop="static" id="applicationModal" data-bs-keyboard="false">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title">
+                    <i class="bi bi-file-earmark-plus me-2"></i>
+                    Добавление заявления
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="applicationForm">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Абитуриент *</label>
+                                <select class="form-select" id="appAbiturientSelect" required>
+                                    <option value="">Выберите абитуриента</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Специальность *</label>
+                                <select class="form-select" id="appSpecialtySelect" required>
+                                    <option value="">Выберите специальность</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Средний балл аттестата</label>
+                                <input type="number" step="0.01" class="form-control" id="appAverageScore" placeholder="Например: 4.5">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Сумма баллов ЕГЭ</label>
+                                <input type="number" class="form-control" id="appEgeScore" placeholder="Например: 250">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Индивидуальные достижения</label>
+                                <input type="number" class="form-control" id="appAchievements" value="0">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Оригинал аттестата</label>
+                                <select class="form-select" id="appIsOriginal">
+                                    <option value="false">Копия</option>
+                                    <option value="true">Оригинал</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ===== НОВЫЕ ПОЛЯ ДЛЯ АТТЕСТАТА ===== -->
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Серия аттестата</label>
+                                <input type="text" class="form-control" id="appCertificateSeries" placeholder="Например: АБ">
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Номер аттестата</label>
+                                <input type="text" class="form-control" id="appCertificateNumber" placeholder="Например: 123456">
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Дата выдачи аттестата</label>
+                                <input type="date" class="form-control" id="appCertificateIssueDate">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Кем выдан аттестат</label>
+                                <input type="text" class="form-control" id="appCertificateIssuedBy" placeholder="Например: МБОУ СОШ №1">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                <button type="button" class="btn btn-success" id="saveApplicationBtn">Сохранить</button>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Модальное окно: Редактирование заявления -->
+    <div class="modal fade" id="editApplicationModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title">
+                        <i class="bi bi-pencil me-2"></i>
+                        Редактирование заявления
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="editApplicationForm">
+                        <input type="hidden" id="editApplicationId" value="0">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Абитуриент</label>
+                            <select class="form-select" id="editAppAbiturientSelect" disabled>
+                                <option value="">Выберите абитуриента</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Специальность</label>
+                            <select class="form-select" id="editAppSpecialtySelect" disabled>
+                                <option value="">Выберите специальность</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Средний балл аттестата</label>
+                            <input type="number" step="0.01" class="form-control" id="editAppAverageScore" placeholder="Например: 4.5">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Сумма баллов ЕГЭ</label>
+                            <input type="number" class="form-control" id="editAppEgeScore" placeholder="Например: 250">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Индивидуальные достижения</label>
+                            <input type="number" class="form-control" id="editAppAchievements" value="0">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Оригинал аттестата</label>
+                            <select class="form-select" id="editAppIsOriginal">
+                                <option value="false">Копия</option>
+                                <option value="true">Оригинал</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                    <button type="button" class="btn btn-warning" id="saveEditApplicationBtn">Сохранить изменения</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно: Специальность -->
+    <div class="modal fade" id="specialtyModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+                    <h5 class="modal-title text-white">
+                        <i class="bi bi-plus-circle me-2"></i>
+                        <span id="specialtyModalTitle">Добавление специальности</span>
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="specialtyForm">
+                        <input type="hidden" id="editSpecialtyId" value="0">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Код специальности *</label>
+                            <input type="text" class="form-control" id="specialtyCode" placeholder="Например: 38.02.06" required>
+                            <small class="text-muted">Уникальный код специальности</small>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Название *</label>
+                            <input type="text" class="form-control" id="specialtyName" placeholder="Например: Финансы" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Отделение *</label>
+                            <select class="form-select" id="specialtyDepartment" required>
+                                <option value="">Выберите отделение</option>
+                                <option value="Бюджетное отделение">Бюджетное отделение</option>
+                                <option value="Коммерческое отделение">Коммерческое отделение</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Форма обучения *</label>
+                            <select class="form-select" id="specialtyStudyForm" required>
+                                <option value="">Выберите форму</option>
+                                <option value="Очная">Очная</option>
+                                <option value="Заочная">Заочная</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Бюджетных мест</label>
+                                    <input type="number" class="form-control" id="specialtyBudgetPlaces" value="0" min="0">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Платных мест</label>
+                                    <input type="number" class="form-control" id="specialtyPaidPlaces" value="0" min="0">
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                    <button type="button" class="btn btn-primary" id="saveSpecialtyBtn">Сохранить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно: Просмотр абитуриента -->
+    <div class="modal fade" id="viewAbiturientModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+                    <h5 class="modal-title text-white">
+                        <i class="bi bi-person-lines-fill me-2"></i>
+                        Полная информация об абитуриенте
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="viewAbiturientBody" style="max-height: 500px; overflow-y: auto;">
+                    <div class="text-center py-4">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Загрузка...</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Модальное окно: Управление льготами -->
+<!-- Модальное окно: Управление льготами -->
+<div class="modal fade" id="benefitModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); border: none; padding: 20px 24px;">
+                <h5 class="modal-title text-white">
+                    <i class="bi bi-star-fill text-warning me-2"></i>
+                    Управление льготами
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" style="padding: 24px; background: #f8f9fa;">
+                <input type="hidden" id="benefitApplicationId" value="0">
+
+                <!-- Добавление льготы -->
+                <div class="card border-0 shadow-sm" style="border-radius: 12px;">
+                    <div class="card-body">
+                        <label class="form-label fw-semibold">
+                            <i class="bi bi-plus-circle text-success me-1"></i>
+                            Добавить льготу
+                        </label>
+                        <div class="input-group">
+                            <select class="form-select" id="benefitCategorySelect" style="border-radius: 8px 0 0 8px; border: 1px solid #dee2e6; padding: 10px 14px; font-size: 0.95rem;">
+                                <option value="">📋 Выберите категорию льготы</option>
+                            </select>
+                            <button class="btn btn-success" id="addBenefitBtn" style="border-radius: 0 8px 8px 0; padding: 10px 20px; font-weight: 600;">
+                                <i class="bi bi-plus-lg me-1"></i> Добавить
+                            </button>
+                        </div>
+                        <small class="text-muted mt-2 d-block">
+                            <i class="bi bi-info-circle me-1"></i>
+                            Льгота добавляется сразу с бонусными баллами
+                        </small>
+                    </div>
+                </div>
+
+                <!-- Список добавленных льгот -->
+                <div class="card border-0 shadow-sm mt-3" style="border-radius: 12px;">
+                    <div class="card-header bg-transparent border-0 px-3 pt-3">
+                        <h6 class="mb-0 fw-semibold">
+                            <i class="bi bi-list-check text-primary me-1"></i>
+                            Добавленные льготы
+                            <span class="badge bg-secondary ms-2" id="benefitCount">0</span>
+                        </h6>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0" id="benefitListTable" style="font-size: 0.9rem;">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th style="padding: 10px 16px;">Категория</th>
+                                        <th style="padding: 10px 16px; width: 80px; text-align: center;">Баллы</th>
+                                        <th style="padding: 10px 16px; width: 60px; text-align: center;"></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="benefitListBody">
+                                    <tr>
+                                        <td colspan="3" class="text-center text-muted py-4">
+                                            <i class="bi bi-inbox fs-2 d-block mb-2"></i>
+                                            Нет добавленных льгот
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer" style="border-top: 1px solid #e9ecef; padding: 16px 24px; background: white;">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="border-radius: 8px; padding: 8px 24px;">
+                    <i class="bi bi-x-lg me-1"></i> Закрыть
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

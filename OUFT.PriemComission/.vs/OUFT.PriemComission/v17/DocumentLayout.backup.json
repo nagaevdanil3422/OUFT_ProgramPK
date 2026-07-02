@@ -1,0 +1,696 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\benefitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\benefitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\services\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:services\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\data\\collegedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:data\\collegedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\models\\applicationbenefit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:models\\applicationbenefit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\models\\benefitcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:models\\benefitcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\dtos\\benefitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:dtos\\benefitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\dtos\\applicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:dtos\\applicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\dtos\\abiturientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:dtos\\abiturientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\models\\abiturient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:models\\abiturient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\abiturientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\abiturientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\specialtiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\specialtiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\ratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\ratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\migrations\\20260624183211_addauditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:migrations\\20260624183211_addauditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\danil\\.nuget\\packages\\epplus\\6.2.10\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\ouft.priemcomission.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:ouft.priemcomission.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\services\\interfaces\\iratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:services\\interfaces\\iratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\services\\abiturientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:services\\abiturientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\services\\interfaces\\iabiturientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:services\\interfaces\\iabiturientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\areas\\identity\\pages\\account\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:areas\\identity\\pages\\account\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\dtos\\documentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:dtos\\documentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\migrations\\20260623102534_addoriginalcertificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:migrations\\20260623102534_addoriginalcertificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\migrations\\20260623091841_adddecimalprecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:migrations\\20260623091841_adddecimalprecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\migrations\\20260623091658_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:migrations\\20260623091658_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\migrations\\20260625183812_addcertificatefields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:migrations\\20260625183812_addcertificatefields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|c:\\users\\danil\\onedrive\\desktop\\yourcollegeapp\\ouft.priemcomission\\migrations\\20260628182016_addbenefitsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54E990D-5D7A-4D74-98D3-DF22BF12EAA9}|OUFT.PriemComission.csproj|solutionrelative:migrations\\20260628182016_addbenefitsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20260628182016_AddBenefitSystem.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260628182016_AddBenefitSystem.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260628182016_AddBenefitSystem.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260628182016_AddBenefitSystem.cs",
+              "RelativeToolTip": "Migrations\\20260628182016_AddBenefitSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T18:20:16.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BenefitsController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\BenefitsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BenefitsController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\BenefitsController.cs",
+              "RelativeToolTip": "Controllers\\BenefitsController.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAYwM4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:32:28.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BenefitDto.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\BenefitDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\BenefitDto.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\BenefitDto.cs",
+              "RelativeToolTip": "DTOs\\BenefitDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:32:00.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationBenefit.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\ApplicationBenefit.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationBenefit.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\ApplicationBenefit.cs",
+              "RelativeToolTip": "Models\\ApplicationBenefit.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA6wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:30:57.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BenefitCategory.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\BenefitCategory.cs",
+              "RelativeDocumentMoniker": "Models\\BenefitCategory.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\BenefitCategory.cs",
+              "RelativeToolTip": "Models\\BenefitCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:30:30.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20260625183812_AddCertificateFields.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260625183812_AddCertificateFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260625183812_AddCertificateFields.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260625183812_AddCertificateFields.cs",
+              "RelativeToolTip": "Migrations\\20260625183812_AddCertificateFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T18:38:12.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260624183211_AddAuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260624183211_AddAuditLog.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260624183211_AddAuditLog.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260624183211_AddAuditLog.cs",
+              "RelativeToolTip": "Migrations\\20260624183211_AddAuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:32:12.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "Controllers\\AuditController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAA1wEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:27:30.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "Models\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\AuditLog.cs",
+              "RelativeToolTip": "Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:27:13.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAADwv2MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:26:44.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\danil\\.nuget\\packages\\epplus\\6.2.10\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\.nuget\\packages\\epplus\\6.2.10\\readme.txt",
+              "ToolTip": "C:\\Users\\danil\\.nuget\\packages\\epplus\\6.2.10\\readme.txt",
+              "RelativeToolTip": "..\\..\\..\\..\\.nuget\\packages\\epplus\\6.2.10\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-24T18:18:16.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IRatingService.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\Interfaces\\IRatingService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IRatingService.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\Interfaces\\IRatingService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IRatingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:25:59.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AbiturientService.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\AbiturientService.cs",
+              "RelativeDocumentMoniker": "Services\\AbiturientService.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\AbiturientService.cs",
+              "RelativeToolTip": "Services\\AbiturientService.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAqwNEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:07:45.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAbiturientService.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\Interfaces\\IAbiturientService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAbiturientService.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\Interfaces\\IAbiturientService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAbiturientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:07:11.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AbiturientDto.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\AbiturientDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AbiturientDto.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\AbiturientDto.cs",
+              "RelativeToolTip": "DTOs\\AbiturientDto.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:03:06.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Abiturient.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\Abiturient.cs",
+              "RelativeDocumentMoniker": "Models\\Abiturient.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\Abiturient.cs",
+              "RelativeToolTip": "Models\\Abiturient.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:02:44.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SpecialtiesController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\SpecialtiesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SpecialtiesController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\SpecialtiesController.cs",
+              "RelativeToolTip": "Controllers\\SpecialtiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:43:17.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RatingController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\RatingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RatingController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\RatingController.cs",
+              "RelativeToolTip": "Controllers\\RatingController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwCgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:43:13.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AbiturientsController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\AbiturientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AbiturientsController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\AbiturientsController.cs",
+              "RelativeToolTip": "Controllers\\AbiturientsController.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAYwMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:42:30.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAmwOoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:31:16.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\wwwroot\\index.html",
+              "RelativeToolTip": "wwwroot\\index.html",
+              "ViewState": "AgIAAK4CAAAAAAAAAAAqwMUCAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-23T10:26:36.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20260623102534_AddOriginalCertificate.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260623102534_AddOriginalCertificate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260623102534_AddOriginalCertificate.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260623102534_AddOriginalCertificate.cs",
+              "RelativeToolTip": "Migrations\\20260623102534_AddOriginalCertificate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:25:34.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationsController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\ApplicationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApplicationsController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\ApplicationsController.cs",
+              "RelativeToolTip": "Controllers\\ApplicationsController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAwwKQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:24:49.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDto.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\ApplicationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ApplicationDto.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\ApplicationDto.cs",
+              "RelativeToolTip": "DTOs\\ApplicationDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:23:50.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "Models\\Application.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\Application.cs",
+              "RelativeToolTip": "Models\\Application.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAA2wEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:23:28.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:00:07.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-23T09:59:30.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:55:35.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Areas\\Identity\\Pages\\Account\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Areas\\Identity\\Pages\\Account\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T09:54:51.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T09:54:29.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T09:53:34.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "wwwroot\\css\\style.css",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAqwIEBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-23T09:34:34.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\wwwroot\\js\\app.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\app.js",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\wwwroot\\js\\app.js",
+              "RelativeToolTip": "wwwroot\\js\\app.js",
+              "ViewState": "AgIAALMEAAAAAAAAAAAcwMgEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-23T09:31:43.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20260623091841_AddDecimalPrecision.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260623091841_AddDecimalPrecision.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260623091841_AddDecimalPrecision.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260623091841_AddDecimalPrecision.cs",
+              "RelativeToolTip": "Migrations\\20260623091841_AddDecimalPrecision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:18:41.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CollegeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Data\\CollegeDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\CollegeDbContext.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Data\\CollegeDbContext.cs",
+              "RelativeToolTip": "Data\\CollegeDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:17:57.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260623091658_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260623091658_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260623091658_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Migrations\\20260623091658_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260623091658_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:16:58.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DocumentService.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\DocumentService.cs",
+              "RelativeDocumentMoniker": "Services\\DocumentService.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\DocumentService.cs",
+              "RelativeToolTip": "Services\\DocumentService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:15:49.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DocumentDto.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\DocumentDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\DocumentDto.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\DTOs\\DocumentDto.cs",
+              "RelativeToolTip": "DTOs\\DocumentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:15:37.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DocumentsController.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\DocumentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DocumentsController.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Controllers\\DocumentsController.cs",
+              "RelativeToolTip": "Controllers\\DocumentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:15:18.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RatingService.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\RatingService.cs",
+              "RelativeDocumentMoniker": "Services\\RatingService.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Services\\RatingService.cs",
+              "RelativeToolTip": "Services\\RatingService.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAYwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:14:36.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "Models\\Document.cs",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\Models\\Document.cs",
+              "RelativeToolTip": "Models\\Document.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:14:23.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OUFT.PriemComission.csproj",
+              "DocumentMoniker": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\OUFT.PriemComission.csproj",
+              "RelativeDocumentMoniker": "OUFT.PriemComission.csproj",
+              "ToolTip": "C:\\Users\\danil\\OneDrive\\Desktop\\YourCollegeApp\\OUFT.PriemComission\\OUFT.PriemComission.csproj",
+              "RelativeToolTip": "OUFT.PriemComission.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T09:11:38.517Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

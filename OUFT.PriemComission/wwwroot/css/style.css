@@ -1,0 +1,386 @@
+﻿/* ========== Общие стили ========== */
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ========== Навигация ========== */
+.navbar-brand {
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+    .navbar-brand span {
+        color: #f5c842;
+    }
+
+/* ========== Вкладки ========== */
+.nav-tabs {
+    background: white;
+    border-radius: 10px;
+    padding: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+}
+
+    .nav-tabs .nav-link {
+        border: none;
+        border-radius: 8px;
+        padding: 10px 20px;
+        color: #6c757d;
+        font-weight: 500;
+        transition: all 0.2s;
+    }
+
+        .nav-tabs .nav-link:hover {
+            color: #0d6efd;
+            background: #f8f9fa;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: #0d6efd;
+            background: #e7f1ff;
+            font-weight: 600;
+        }
+
+        .nav-tabs .nav-link i {
+            font-size: 1.1rem;
+        }
+
+        .nav-tabs .nav-link .badge {
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            background: #e9ecef !important;
+            color: #495057;
+        }
+
+/* ========== Карточки ========== */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    background: white;
+    border-bottom: 1px solid #e9ecef;
+}
+
+    .card-header .btn {
+        border-radius: 8px;
+    }
+
+/* ========== Таблицы ========== */
+.table {
+    font-size: 0.9rem;
+}
+
+    .table thead th {
+        font-weight: 600;
+        color: #495057;
+        border-bottom: 2px solid #e9ecef;
+        padding: 12px 8px;
+    }
+
+    .table tbody td {
+        padding: 10px 8px;
+        vertical-align: middle;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f8f9fa;
+    }
+
+/* ========== Кнопки действий ========== */
+.btn-sm {
+    border-radius: 6px;
+    padding: 4px 10px;
+}
+
+    .btn-sm i {
+        font-size: 0.9rem;
+    }
+
+/* ========== Бейджи ========== */
+.badge {
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* ========== Модальные окна ========== */
+.modal-header {
+    border-bottom: none;
+    padding: 16px 24px;
+}
+
+.modal-footer {
+    border-top: none;
+    padding: 16px 24px;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.modal-lg {
+    max-width: 800px;
+}
+
+/* ========== Формы ========== */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+    }
+
+.form-label {
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+    color: #495057;
+}
+
+.input-group-text {
+    background: white;
+    border-radius: 8px 0 0 8px;
+}
+
+/* ========== Анимации ========== */
+.tab-content {
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== Адаптивность ========== */
+@media (max-width: 768px) {
+    .nav-tabs .nav-link {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+
+    .table {
+        font-size: 0.8rem;
+    }
+
+    .card-header {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+        .card-header .btn {
+            font-size: 0.8rem;
+            padding: 4px 8px;
+        }
+}
+
+/* ========== Скролл для модального окна ========== */
+#viewAbiturientBody::-webkit-scrollbar {
+    width: 6px;
+}
+
+#viewAbiturientBody::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#viewAbiturientBody::-webkit-scrollbar-thumb {
+    background: #c1c7cd;
+    border-radius: 10px;
+}
+
+    #viewAbiturientBody::-webkit-scrollbar-thumb:hover {
+        background: #a0a7ae;
+    }
+
+/* ========== Пустые состояния ========== */
+.text-center.text-muted {
+    color: #adb5bd !important;
+    font-style: italic;
+}
+
+/* ========== Код в таблице ========== */
+code {
+    background: #f8f9fa;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+/* ========== Уведомления ========== */
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+/* ========== TOAST УВЕДОМЛЕНИЯ ========== */
+@keyframes slideInRight {
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+}
+
+/* Стили для контейнера тостов */
+#toastContainer {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    z-index: 9999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    max-width: 420px !important;
+    width: 100% !important;
+    pointer-events: none !important;
+}
+
+.toast-notification {
+    pointer-events: auto !important;
+    animation: slideInRight 0.4s ease forwards !important;
+}
+
+/* Адаптация для мобильных */
+@media (max-width: 576px) {
+    #toastContainer {
+        top: 10px !important;
+        right: 10px !important;
+        left: 10px !important;
+        max-width: none !important;
+        width: auto !important;
+    }
+}
+
+
+/* ========== TOAST УВЕДОМЛЕНИЯ ========== */
+@keyframes slideInRight {
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+}
+
+#toastContainer {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    z-index: 9999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    max-width: 420px !important;
+    width: 100% !important;
+    pointer-events: none !important;
+}
+
+.toast-notification {
+    pointer-events: auto !important;
+    animation: slideInRight 0.4s ease forwards !important;
+}
+
+@media (max-width: 576px) {
+    #toastContainer {
+        top: 10px !important;
+        right: 10px !important;
+        left: 10px !important;
+        max-width: none !important;
+        width: auto !important;
+    }
+}
+
+/* ========== ЛЬГОТЫ ========== */
+#benefitModal .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+#benefitModal .table th {
+    font-weight: 600;
+    color: #495057;
+    border-bottom: 2px solid #e9ecef;
+}
+
+#benefitModal .table td {
+    vertical-align: middle;
+}
+
+#benefitModal .badge {
+    font-weight: 500;
+}
+
+/* Анимация при добавлении льготы */
+@keyframes fadeInRow {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#benefitListBody tr {
+    animation: fadeInRow 0.3s ease forwards;
+}
+
+    #benefitListBody tr:nth-child(2) {
+        animation-delay: 0.05s;
+    }
+
+    #benefitListBody tr:nth-child(3) {
+        animation-delay: 0.1s;
+    }
+
+    #benefitListBody tr:nth-child(4) {
+        animation-delay: 0.15s;
+    }
